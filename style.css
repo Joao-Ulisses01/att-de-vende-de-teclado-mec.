@@ -10,7 +10,6 @@ body {
     display: flex;
     flex-wrap: wrap;
 }
-
 .header {
     width: 1004px;
     height: 103px;
@@ -21,7 +20,6 @@ body {
     padding-left: 37px;
     column-gap: 28px;
 }
-
 .t1 {
     width: 78px;
     height: 77px;
@@ -29,37 +27,31 @@ body {
     border-radius: 50%;
     margin-right: 387px;
 }
-
 .t2 {
     width: 92px;
     height: 39px;
     background-color: #FCDE56;
 }
-
 .t2 {
     width: 92px;
     height: 39px;
     background-color: #FCDE56;
 }
-
 .t3 {
     width: 92px;
     height: 39px;
     background-color: #FCDE56;
 }
-
 .t4 {
     width: 92px;
     height: 39px;
     background-color: #FCDE56;
 }
-
 .t5 {
     width: 92px;
     height: 39px;
     background-color: #FCDE56;
 }
-
 .d1 {
     position: absolute;
     width: 377px;
@@ -70,7 +62,6 @@ body {
     border-radius: 3%;
     top: 120px;
 }
-
 .ver1 {
     position: absolute;
     width: 548px;
@@ -82,31 +73,26 @@ body {
     flex-wrap: wrap;
     row-gap: 28px;
 }
-
 .d2 {
     width: 548px;
     height: 96px;
     background-color: #FDDE53;
 }
-
 .d3 {
     width: 518px;
     height: 51px;
     background-color: #FDDE52;
 }
-
 .d4 {
     width: 417px;
     height: 39px;
     background-color: #FDDE52;
 }
-
 .d5 {
     width: 341px;
     height: 69px;
     background-color: #0657C5;
 }
-
 .c1 {
     width: 465px;
     height: 253px;
@@ -120,7 +106,6 @@ body {
     justify-content: space-between;
     padding: 20px;
 }
-
 .c2 {
     width: 464px;
     height: 253px;
@@ -134,7 +119,6 @@ body {
     justify-content: space-between;
     padding: 20px;
 }
-
 .c3 {
     width: 973px;
     height: 553px;
@@ -152,7 +136,6 @@ body {
     row-gap: 15px;
     gap: 17px;
 }
-
 .footer {
     position: absolute;
     bottom: 10px;
@@ -163,57 +146,48 @@ body {
     align-items: flex-start;
     justify-content: center;
 }
-
 .f1 {
     width: 413px;
     height: 51px;
     background-color: #27A451;
 }
-
 .f2 {
     width: 414px;
     height: 138px;
     background-color: #FDDD52;
 }
-
 .f3 {
     width: 413px;
     height: 51px;
     background-color: #27A451;
 }
-
 .f4 {
     width: 414px;
     height: 138px;
     background-color: #FDDD52;
 }
-
 .g1 {
     width: 923px;
     height: 48px;
     background-color: #26A451;
 }
-
 .g2 {
     width: 165px;
     height: 31px;
     background-color: #27A452;
 }
-
 .g3 {
     width: 258px;
     height: 38px;
     background-color: #FDDD51;
 
 }
-
 .g4 {
     width: 165px;
     height: 31px;
     background-color: #27A452;
     margin-left: 26px;
 }
-
 .g5 {
     position: relative;
     width: 258px;
@@ -221,26 +195,22 @@ body {
     background-color: #FDDD51;
     left: 7px;
 }
-
 .g6 {
     width: 165px;
     height: 31px;
     background-color: #27A452;
 }
-
 .g7 {
     width: 258px;
     height: 38px;
     background-color: #FDDD51;
 }
-
 .g8 {
     width: 165px;
     height: 31px;
     background-color: #27A452;
     margin-left: 26px;
 }
-
 .g9 {
     position: relative;
     width: 258px;
@@ -248,7 +218,6 @@ body {
     background-color: #FDDD51;
     left: 7px;
 }
-
 .g10 {
     width: 924px;
     height: 29px;
@@ -256,13 +225,11 @@ body {
     position: relative;
     top: 4px;
 }
-
 .g11 {
     width: 926px;
     height: 119px;
     background-color: #FDDD52;
 }
-
 .g12 {
     width: 30px;
     height: 29px;
@@ -271,24 +238,20 @@ body {
     position: relative;
     bottom: 5px;
 }
-
 .g13 {
     width: 454px;
     height: 22px;
     background-color: #27A350;
 }
-
 .g19{
     width: 451px;
     height: 6px;
     background-color: #17A954;
 }
-
 .inv {
     width: 160px;
     height: 20px;
 }
-
 .g14 {
     position: relative;
     width: 287px;
@@ -296,7 +259,6 @@ body {
     background-color: #0658C6;
     bottom: 10px;
 }
-
 .s1 {
     position: relative;
     width: 193px;
@@ -304,7 +266,6 @@ body {
     background-color: #FCDD55;
     top: 10px;
 }
-
 .g15 {
     width: 276px;
     height: 7px;
